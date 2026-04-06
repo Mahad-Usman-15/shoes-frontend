@@ -1,0 +1,263 @@
+/* ============================================================
+   NEW ARRIVALS SECTION
+   ============================================================ */
+.arrivals {
+  background-color: var(--color-surface-muted);
+  padding: var(--space-20) var(--gutter);
+}
+
+.arrivals__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+/* ── Section header ──────────────────────────────────────── */
+.arrivals__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.arrivals__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.arrivals__label {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-brand);
+  line-height: 1.4;
+}
+
+.arrivals__heading {
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-black);
+  color: var(--color-text-primary);
+  line-height: 1.1;
+}
+
+/* ── Nav arrows ──────────────────────────────────────────── */
+.arrivals__nav {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.arrivals__nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border-default);
+  background: var(--color-surface-raised);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: background var(--ease-base), border-color var(--ease-base),
+              box-shadow var(--ease-base);
+}
+
+.arrivals__nav-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.arrivals__nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ── Viewport + track ────────────────────────────────────── */
+.arrivals__viewport-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.arrivals__viewport {
+  overflow: hidden;
+  padding-bottom: var(--space-8);
+  margin-bottom: calc(-1 * var(--space-8));
+}
+
+.arrivals__track {
+  display: flex;
+  gap: 24px;
+  transition: transform var(--ease-slide);
+  will-change: transform;
+  align-items: stretch;
+}
+
+/* ── Product card ────────────────────────────────────────── */
+.arrivals__card {
+  flex: 0 0 calc((100% - 48px) / 3);
+  min-width: 280px;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: box-shadow var(--ease-base), transform var(--ease-base);
+}
+
+.arrivals__card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Image */
+.arrivals__img-wrap {
+  position: relative;
+  margin: var(--space-5) var(--space-5) 0;
+  background-color: var(--color-surface-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 1 / 0.93;
+}
+
+.arrivals__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.arrivals__wish {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 33px;
+  height: 33px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(4px);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--ease-base), transform var(--ease-base);
+}
+
+.arrivals__wish:hover {
+  background: var(--color-surface-raised);
+  transform: scale(1.1);
+}
+
+.arrivals__wish--active svg path {
+  fill: var(--color-danger);
+  stroke: var(--color-danger);
+}
+
+/* Info */
+.arrivals__info {
+  padding: var(--space-4) var(--space-5) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+}
+
+.arrivals__name-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.arrivals__name {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1.4;
+}
+
+.arrivals__price {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-extrabold);
+  color: var(--color-brand);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.arrivals__rating {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.arrivals__stars {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.arrivals__reviews {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-faint);
+  line-height: 1;
+}
+
+/* Add to cart */
+.arrivals__atc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-4);
+  background-color: var(--color-surface-subtle);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  margin-top: auto;
+  transition: background var(--ease-base), color var(--ease-base),
+              box-shadow var(--ease-base);
+}
+
+.arrivals__atc:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.arrivals__atc--added {
+  background-color: var(--color-brand);
+  color: var(--color-text-on-brand);
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 63.9375rem) { /* < 1024px */
+  .arrivals {
+    padding: var(--space-16) var(--gutter);
+  }
+  .arrivals__card { flex: 0 0 calc((100% - 24px) / 2); }
+}
+
+@media (max-width: 47.9375rem) { /* < 768px */
+  .arrivals {
+    padding: var(--space-12) var(--gutter-sm);
+  }
+}
+
+@media (max-width: 39.9375rem) { /* < 640px */
+  .arrivals__heading { font-size: 1.75rem; line-height: 1.2; }
+  .arrivals__card    { flex: 0 0 100%; min-width: 0; }
+  .arrivals__nav-btn { width: 36px; height: 36px; }
+}

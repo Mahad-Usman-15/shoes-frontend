@@ -1,0 +1,137 @@
+/* ============================================================
+   SKELETON LOADERS
+   Shimmer animation for all card-based loading states.
+   Toggle .is-loading on the parent section to show skeletons.
+   ============================================================ */
+
+/* Shimmer keyframe */
+@keyframes shimmer {
+  0%   { background-position: -400% 0; }
+  100% { background-position:  400% 0; }
+}
+
+/* Base skeleton element */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-skeleton-base) 25%,
+    var(--color-skeleton-shine) 50%,
+    var(--color-skeleton-base) 75%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.6s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ── Skeleton lines ──────────────────────────────────────── */
+.sk-line {
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+.sk-line--xs  { width: 40%; }
+.sk-line--sm  { width: 55%; }
+.sk-line--md  { width: 75%; }
+.sk-line--lg  { width: 90%; }
+.sk-line--full{ width: 100%; }
+
+/* ── Product card skeleton ───────────────────────────────── */
+.arrivals__card--skeleton {
+  pointer-events: none;
+}
+
+.arrivals__card--skeleton .sk-img {
+  margin: 20px 20px 0;
+  aspect-ratio: 1 / 0.93;
+  border-radius: var(--radius-lg);
+}
+
+.arrivals__card--skeleton .sk-info {
+  padding: var(--space-4) var(--space-5) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  flex: 1;
+}
+
+.arrivals__card--skeleton .sk-title {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.arrivals__card--skeleton .sk-btn {
+  height: 52px;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* ── Testimonial card skeleton ───────────────────────────── */
+.testimonials__card--skeleton {
+  pointer-events: none;
+}
+
+.testimonials__card--skeleton .sk-author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.testimonials__card--skeleton .sk-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.testimonials__card--skeleton .sk-author-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.testimonials__card--skeleton .sk-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* ── Visibility helpers ──────────────────────────────────── */
+/* Real content hidden while loading */
+.is-loading .arrivals__track,
+.is-loading .arrivals__nav,
+.is-loading .testimonials__carousel,
+.is-loading .testimonials__dots {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Skeleton cards hidden when NOT loading */
+.arrivals__skeletons,
+.testimonials__skeletons {
+  display: none;
+}
+
+.is-loading .arrivals__skeletons,
+.is-loading .testimonials__skeletons {
+  display: flex;
+  gap: 24px;
+  position: absolute;
+  inset: 0 0 32px 0;
+}
+
+.is-loading .arrivals__viewport,
+.is-loading .testimonials__viewport-wrap {
+  position: relative;
+}
+
+/* Fade-in once loaded */
+.arrivals__track,
+.testimonials__carousel {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

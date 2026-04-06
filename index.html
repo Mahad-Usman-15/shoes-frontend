@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <meta name="description" content="FootwearPro — premium performance footwear engineered for comfort and designed for the streets. Shop our latest collection of running shoes and sneakers." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#256af4" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="FootwearPro" />
+  <meta property="og:title"       content="FootwearPro — Step Into the Future" />
+  <meta property="og:description" content="Premium performance footwear engineered for comfort and designed for the streets. Shop the latest collection." />
+  <meta property="og:image"       content="/assets/og-image.jpg" />
+  <meta property="og:url"         content="https://footwearpro.com/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@footwearpro" />
+  <meta name="twitter:title"       content="FootwearPro — Step Into the Future" />
+  <meta name="twitter:description" content="Premium performance footwear engineered for comfort and designed for the streets." />
+  <meta name="twitter:image"       content="/assets/og-image.jpg" />
+
+  <title>FootwearPro — Step Into the Future</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Design tokens -->
+  <link rel="stylesheet" href="css/tokens/colors.css" />
+  <link rel="stylesheet" href="css/tokens/typography.css" />
+  <link rel="stylesheet" href="css/tokens/variables.css" />
+
+  <!-- Base & utilities -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/skeleton.css" />
+
+  <!-- Components -->
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/arrivals.css" />
+  <link rel="stylesheet" href="css/testimonials.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+
+  <!-- Skip navigation (accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <div id="header-root"></div>
+
+  <!-- Main content -->
+  <main id="main-content" tabindex="-1">
+    <div id="hero-root"></div>
+    <div id="arrivals-root"></div>
+    <div id="testimonials-root"></div>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-root"></div>
+
+  <script type="module">
+    import { renderHeader }       from './components/Header.js';
+    import { renderHero }         from './components/Hero.js';
+    import { renderNewArrivals }  from './components/NewArrivals.js';
+    import { renderTestimonials } from './components/Testimonials.js';
+    import { renderFooter }       from './components/Footer.js';
+
+    renderHeader('#header-root');
+    renderHero('#hero-root');
+    renderNewArrivals('#arrivals-root');
+    renderTestimonials('#testimonials-root');
+    renderFooter('#footer-root');
+  </script>
+</body>
+</html>

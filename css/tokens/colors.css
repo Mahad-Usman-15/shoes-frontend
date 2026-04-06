@@ -1,0 +1,52 @@
+/* ============================================================
+   COLOR TOKENS
+   All colour values for the FootwearPro design system.
+   Use these variables everywhere — never hard-code hex values.
+   ============================================================ */
+:root {
+  /* Brand */
+  --color-brand:            #256af4;
+  --color-brand-hover:      #1a57d6;
+  --color-brand-active:     #1448b8;
+  --color-brand-subtle:     rgba(37, 106, 244, 0.10);
+  --color-brand-glow:       rgba(37, 106, 244, 0.20);
+
+  /* Surfaces */
+  --color-surface-page:     #f5f6f8;
+  --color-surface-raised:   #ffffff;
+  --color-surface-muted:    #f8fafc;
+  --color-surface-subtle:   #f1f5f9;
+  --color-surface-hover:    #e2e8f0;
+
+  /* Text */
+  --color-text-primary:     #0f172a;
+  --color-text-secondary:   #475569;
+  --color-text-muted:       #64748b;
+  --color-text-faint:       #94a3b8;
+  --color-text-placeholder: #6b7280;
+  --color-text-on-brand:    #ffffff;
+
+  /* Borders */
+  --color-border-default:   #e2e8f0;
+  --color-border-subtle:    #f1f5f9;
+  --color-border-strong:    #cbd5e1;
+
+  /* Dark surfaces (footer / drawers) */
+  --color-dark-bg:          #0f172a;
+  --color-dark-surface:     #1e293b;
+  --color-dark-hover:       #334155;
+  --color-dark-text:        #94a3b8;
+  --color-dark-border:      #1e293b;
+
+  /* Semantic */
+  --color-danger:           #ef4444;
+  --color-success:          #22c55e;
+  --color-warning:          #f59e0b;
+
+  /* Skeleton shimmer */
+  --color-skeleton-base:    #f1f5f9;
+  --color-skeleton-shine:   #e2e8f0;
+
+  /* Focus ring */
+  --color-focus-ring:       #256af4;
+}

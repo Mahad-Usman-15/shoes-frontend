@@ -1,0 +1,235 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - dialog "Mobile navigation" [ref=e4]:
+      - generic [ref=e5]:
+        - link "FootwearPro home" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: FootwearPro
+        - button "Close navigation menu" [ref=e8] [cursor=pointer]:
+          - img [ref=e9]
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "Shop" [ref=e13] [cursor=pointer]:
+            - /url: "#arrivals-root"
+        - listitem [ref=e14]:
+          - link "New Arrivals" [ref=e15] [cursor=pointer]:
+            - /url: "#arrivals-root"
+        - listitem [ref=e16]:
+          - link "About" [ref=e17] [cursor=pointer]:
+            - /url: "#"
+      - link "Log In" [ref=e19] [cursor=pointer]:
+        - /url: "#"
+    - banner [ref=e20]:
+      - generic [ref=e21]:
+        - link "FootwearPro home" [ref=e22] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e23]: FootwearPro
+        - generic [ref=e24]:
+          - button "Cart, 3 items" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]: "3"
+          - button "Open navigation menu" [ref=e27] [cursor=pointer]
+  - main [ref=e31]:
+    - region "Step Into the Future" [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - note [ref=e36]:
+            - img [ref=e37]
+            - generic [ref=e39]: Limited Edition Available
+          - heading "Step Into the Future" [level=1] [ref=e40]:
+            - text: Step Into the
+            - generic [ref=e41]: Future
+          - paragraph [ref=e42]: Experience the pinnacle of performance and style with our latest high-end collection. Engineered for comfort, designed for the streets.
+          - generic [ref=e43]:
+            - link "Shop Now" [ref=e44] [cursor=pointer]:
+              - /url: "#arrivals-root"
+            - link "View Lookbook" [ref=e45] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e46]:
+          - img [ref=e48]
+          - note [ref=e49]:
+            - img [ref=e50]
+            - generic [ref=e53]:
+              - generic [ref=e54]: Trusted by
+              - generic [ref=e55]: 50k+ Runners
+    - region "New Arrivals" [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: The Collection
+            - heading "New Arrivals" [level=2] [ref=e62]
+          - group "Scroll products" [ref=e63]:
+            - button "Previous products" [disabled] [ref=e64]:
+              - img [ref=e65]
+            - button "Next products" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+        - list [ref=e72]:
+          - article "Velocity X1, $180" [ref=e73]:
+            - generic [ref=e74]:
+              - img "Velocity X1 shoe" [ref=e75]
+              - button "Add Velocity X1 to wishlist" [ref=e76] [cursor=pointer]:
+                - img [ref=e77]
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - heading "Velocity X1" [level=3] [ref=e81]
+                - generic [ref=e82]: $180
+              - img "5 out of 5 stars, 120 reviews" [ref=e83]:
+                - generic [ref=e84]:
+                  - generic [ref=e85]: 5 out of 5 stars
+                  - img [ref=e86]
+                  - img [ref=e88]
+                  - img [ref=e90]
+                  - img [ref=e92]
+                  - img [ref=e94]
+                - generic [ref=e96]: (120 Reviews)
+              - button "Add Velocity X1 to cart" [ref=e97] [cursor=pointer]:
+                - img [ref=e98]
+                - text: Add to Cart
+          - article "CloudRunner Pro, $210" [ref=e101]:
+            - generic [ref=e102]:
+              - img "CloudRunner Pro shoe" [ref=e103]
+              - button "Add CloudRunner Pro to wishlist" [ref=e104] [cursor=pointer]:
+                - img [ref=e105]
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - heading "CloudRunner Pro" [level=3] [ref=e109]
+                - generic [ref=e110]: $210
+              - img "5 out of 5 stars, 85 reviews" [ref=e111]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]: 5 out of 5 stars
+                  - img [ref=e114]
+                  - img [ref=e116]
+                  - img [ref=e118]
+                  - img [ref=e120]
+                  - img [ref=e122]
+                - generic [ref=e124]: (85 Reviews)
+              - button "Add CloudRunner Pro to cart" [ref=e125] [cursor=pointer]:
+                - img [ref=e126]
+                - text: Add to Cart
+          - article "Apex Stealth, $195" [ref=e129]:
+            - generic [ref=e130]:
+              - img "Apex Stealth shoe" [ref=e131]
+              - button "Add Apex Stealth to wishlist" [ref=e132] [cursor=pointer]:
+                - img [ref=e133]
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - heading "Apex Stealth" [level=3] [ref=e137]
+                - generic [ref=e138]: $195
+              - img "4.5 out of 5 stars, 200 reviews" [ref=e139]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]: 4.5 out of 5 stars
+                  - img [ref=e142]
+                  - img [ref=e144]
+                  - img [ref=e146]
+                  - img [ref=e148]
+                  - img [ref=e150]
+                - generic [ref=e152]: (200 Reviews)
+              - button "Add Apex Stealth to cart" [ref=e153] [cursor=pointer]:
+                - img [ref=e154]
+                - text: Add to Cart
+    - region "What Our Runners Say" [ref=e158]:
+      - generic [ref=e159]:
+        - generic [ref=e160]:
+          - heading "What Our Runners Say" [level=2] [ref=e161]
+          - paragraph [ref=e162]: Join the community of elite athletes and casual runners who have elevated their game with FootwearPro.
+        - generic [ref=e163]: "Showing testimonial 2 of 3: Sarah Jenkins"
+        - generic [ref=e164]:
+          - generic "Customer testimonials" [ref=e165]:
+            - generic [ref=e168]:
+              - group "Testimonial 1 of 3" [ref=e169]:
+                - generic: ”
+                - generic [ref=e170]:
+                  - img "Marcus Chen" [ref=e172]
+                  - generic [ref=e173]:
+                    - paragraph [ref=e174]: Marcus Chen
+                    - paragraph [ref=e175]: Marathon Runner
+                - blockquote [ref=e176]: “The CloudRunner Pro is a literal game changer. I’ve shaved 2 minutes off my PB since switching. The energy return is unlike anything I’ve felt.”
+              - group "Testimonial 2 of 3" [ref=e177]:
+                - generic: ”
+                - generic [ref=e178]:
+                  - img "Sarah Jenkins" [ref=e180]
+                  - generic [ref=e181]:
+                    - paragraph [ref=e182]: Sarah Jenkins
+                    - paragraph [ref=e183]: Fitness Coach
+                - blockquote [ref=e184]: “Style meets substance. I wear my Apex Stealths for training sessions and then straight to coffee. They look incredible and perform better.”
+              - group "Testimonial 3 of 3" [ref=e185]:
+                - generic: ”
+                - generic [ref=e186]:
+                  - img "David Miller" [ref=e188]
+                  - generic [ref=e189]:
+                    - paragraph [ref=e190]: David Miller
+                    - paragraph [ref=e191]: Trail Enthusiast
+                - blockquote [ref=e192]: “The durability is astounding. I’ve put 500 miles on my Velocity X1s and the cushioning still feels as responsive as day one.”
+          - group "Carousel controls" [ref=e193]:
+            - tablist "Testimonial navigation" [ref=e194]:
+              - button "Go to testimonial 1" [ref=e195] [cursor=pointer]
+              - button "Go to testimonial 2" [ref=e196] [cursor=pointer]
+              - button "Go to testimonial 3" [ref=e197] [cursor=pointer]
+            - button "Pause auto-rotation" [ref=e198] [cursor=pointer]:
+              - img [ref=e199]
+              - generic [ref=e202]: Pause
+              - img [ref=e203]
+              - generic [ref=e205]: Play
+  - contentinfo "Site footer" [ref=e207]:
+    - generic [ref=e208]:
+      - generic [ref=e209]:
+        - link "FootwearPro home" [ref=e210] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e211]: FootwearPro
+        - paragraph [ref=e212]: Redefining human movement through innovative design and sustainable engineering. Born in the city, built for the world.
+        - generic "Social media links" [ref=e213]:
+          - link "Visit our website" [ref=e214] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e215]
+          - link "Follow us on Twitter / X" [ref=e218] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e219]
+          - link "Follow us on Instagram" [ref=e221] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e222]
+      - generic [ref=e226]:
+        - heading "Quick Links" [level=3] [ref=e227]
+        - list "Quick Links" [ref=e228]:
+          - listitem [ref=e229]:
+            - link "Shop All" [ref=e230] [cursor=pointer]:
+              - /url: "#arrivals-root"
+          - listitem [ref=e231]:
+            - link "New Releases" [ref=e232] [cursor=pointer]:
+              - /url: "#arrivals-root"
+          - listitem [ref=e233]:
+            - link "Best Sellers" [ref=e234] [cursor=pointer]:
+              - /url: "#arrivals-root"
+          - listitem [ref=e235]:
+            - link "Sale" [ref=e236] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=e237]:
+        - heading "Support" [level=3] [ref=e238]
+        - list "Support" [ref=e239]:
+          - listitem [ref=e240]:
+            - link "Size Guide" [ref=e241] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e242]:
+            - link "Shipping Policy" [ref=e243] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e244]:
+            - link "Returns & Exchanges" [ref=e245] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e246]:
+            - link "Contact Us" [ref=e247] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=e248]:
+        - heading "Newsletter" [level=3] [ref=e249]
+        - paragraph [ref=e250]: Join the inner circle and get 15% off your first order.
+        - form "Newsletter" [ref=e251]:
+          - generic [ref=e252]: Email address
+          - textbox "Email address" [ref=e253]:
+            - /placeholder: Your email address
+          - button "Subscribe" [ref=e254] [cursor=pointer]
+    - generic [ref=e255]:
+      - generic [ref=e256]: © 2024 FootwearPro International. All Rights Reserved.
+      - navigation "Legal links" [ref=e257]:
+        - link "Privacy Policy" [ref=e258] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms of Service" [ref=e259] [cursor=pointer]:
+          - /url: "#"
